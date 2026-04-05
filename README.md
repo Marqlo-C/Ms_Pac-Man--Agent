@@ -1,4 +1,4 @@
-# PA3-Bonus
+# Ms. Pac-Man Agent
 
 This project explores how a Deep Q-Network can learn to play Ms. Pac-Man from visual input. The notebook trains a standard DQN agent first, then runs a bonus setup with a few more aggressive choices around the target update strategy, loss function, and hyperparameters.
 
